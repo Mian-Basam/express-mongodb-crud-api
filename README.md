@@ -13,6 +13,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Quick Start](#quick-start)
@@ -34,6 +35,20 @@ This project is a **template for building REST APIs with Express and MongoDB**. 
 - **Controllers** handle requests and responses, plus error status codes
 - **Models** define the Mongoose schema and its validation
 - **Config** connects to the database
+
+## Screenshots
+
+<img src="screenshots/server-start.png" alt="Starting the Express MongoDB CRUD API and creating a user with curl" width="100%">
+<p align="center"><sub>Starting the server and creating a user (<code>201 Created</code>)</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/crud-requests.png" alt="GET all users and GET user by id responses" width="100%"><br><sub>List all users and get one by ID</sub></td>
+    <td width="50%" align="center"><img src="screenshots/update-delete.png" alt="PUT update, DELETE and duplicate email validation responses" width="100%"><br><sub>Update, delete, and duplicate-email rejection (<code>400</code>)</sub></td>
+  </tr>
+</table>
+
+> Real requests and responses, captured against a local MongoDB instance.
 
 ## Features
 
